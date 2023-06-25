@@ -1,5 +1,5 @@
 
-This minimalist sample with step by step instructions will let you create your first *insrcdata* project for the Rust target language.
+This minimalist sample with step-by-step instructions will let you create your first *insrcdata* project for the Rust target language.
 
 You will need to have insrcdata but also [Rust toolchain](https://www.rust-lang.org/tools/install) installed on your computer. 
 
@@ -20,12 +20,12 @@ Hello
 World !
 ```
 
-The first line of the file is a header that define the name of the columns.
-So helloworld.csv file define a table with two entries of one column named "sentence".
+The first line of the file is a header that defines the names of the columns.
+So helloworld.csv file defines a table with two entries of one column named "sentence".
 
 ### project configuration file
 
-Again at the root of the project, create hellodata.toml :
+Staying at the root of the project, create hellodata.toml :
 
 ```toml
 dest = 'src/hellodata.rs'
@@ -39,26 +39,26 @@ array = true
 name = 'sentence'
 ```
 
-dest : specify where de generated source must be written. The .rs extension target the Rust language.
+dest : specify where the generated source code must be written. The .rs extension target the Rust language.
 
-Our project contain only one table corresponding to the helloworld.csv file we created above. We want the generated array to be named HelloWord. The array flag will create a public getter to the generated  array, we will need it to iterate over the rows of the table.
+Our project contains only one table, corresponding to the helloworld.csv file we created above. We want the generated array to be named HelloWord. The array flag will create a public getter for the generated  array; we will need it to iterate over the rows of the table.
 
-Finally the table will contain a single column, that will match the field with the same name *sentence* in generated source code.
+Finally, the table will contain a single column matching the field with the same name *sentence* in generated source code.
 
 ### generate source
 
-open a terminal in this directory and type the command
+Open a terminal in this directory and type the command
 
 ```console
 insrcdata helloworld.toml
 ```
 
-You main need to prefix insrcdata by its actual location if it is not in your executable search PATH.
-The command  produce the file src/hellodata.rs  
+You may need to prefix insrcdata by its actual location if it is not in your executable search PATH.
+The command produces the file src/hellodata.rs  
 
 ### write the main function
 Complete src/main.rs to access the data. 
-This code will iterate over all the rows of HelloWorld array and print the content of the field sentence() for each row.
+This code will iterate over all the rows of the HelloWorld array and will print the content of the field sentence() for each row.
 
 ```rust
 mod hellodata;
