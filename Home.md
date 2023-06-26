@@ -40,6 +40,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 ### Functions
 - [Traits](./Traits) : use traits to add custom methods to generated structures
 - [Range searching](./Range-searching) : indexed search of rows by values
+- [Array accessor](./Array-accessor) : to access all the records defined in a table
 
 ### Columns data types
 - [Integer](./Column-integer) : 8, 16, 32 and 64 bits, signed or unsigned integer data type
