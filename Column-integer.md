@@ -17,7 +17,7 @@ the method will be generated for struct Foo :
 fn bar(&self) -> u32 
 ```
 
- 
+Using a getter method instead of granting direct access to struct member will allow various optimizations. Current version of insrcdata is able to save space when the range of values actually stored in the field can fit in a shorter integer type that will be used by struct member.
 
 ## C code
 In C code int8_t, int16_t, int32_t and int64_t will be used for signed values
