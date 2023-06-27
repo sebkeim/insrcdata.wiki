@@ -30,7 +30,7 @@ typedef struct {
 typedef enum {
 ...
 } foos_t;
-const struct foo_t* foos_foo(foos_t label);
+const struct foo_t* foo_from_foos(foos_t label);
 const struct foos_t foo_foos(const foo_t *row);
 ```
 Note that this functions doesn't check that the label is actually defined.
