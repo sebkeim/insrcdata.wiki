@@ -2,7 +2,9 @@ Define labels to access individual rows from your source code
 
 ## configuration file
 
-In the table.col section, use the format field with the 'label' value 
+In the table.col section, use the format field with the 'label' value. 
+
+The enum type implementing the label collection will be take the name of the column.
 
 The csv doesn't need to define a label for each row : empty labels will be ignored
 
@@ -19,6 +21,19 @@ Define an enum that contains the index of the row in the generated array.
 
 Identifiers are automatically converted to SHOUTY_SNAKE_CASE.
 
+Two methods will be generated to respectively retrieve a row from a label and the label for a row;
+if you have defined a table *foo* with a label column *foos* insrdata for C will produce :
+```C
+typedef struct {
+...
+} foo_t;
+typedef enum {
+...
+} foos_t;
+const struct foo_t* foos_foo(foos_t label);
+const struct foos_t foo_foos(const foo_t *row);
+```
+Note that this functions doesn't check that the label is actually defined.
 
 ## coding advice
 
@@ -31,5 +46,5 @@ Don't rely on case to differentiate two identifiers :  identifier case will be a
 
 We suggest the use of SHOUTY_SNAKE_CASE identifiers in source.csv files
 
-
+You should use the plural form of the table as enum type name. 
  
