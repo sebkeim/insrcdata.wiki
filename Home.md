@@ -33,18 +33,19 @@ And it can also work with joins between tables, allowing a field in the first ta
 
 ## Tutorials
 
-- [HelloWorld](./Hello-World-tutorial) : a minimalist sample that displays the famous “Hello, World!”.
+- [HelloWorld](./Hello-World-tutorial): a minimalist sample that displays the famous “Hello, World!”.
  
 ## References
 
 ### Functions
-- [Traits](./Traits) : use traits to add custom methods to generated structures
-- [Range searching](./Range-searching) : indexed search of rows by values
-- [Array accessor](./Array-accessor) : to access all the records defined in a table
-- [Single value](./Single-value) : remove duplicate rows
+- [Traits](./Traits): use traits to add custom methods to generated structures
+- [Range searching](./Range-searching): indexed search of rows by values
+- [Array accessor](./Array-accessor): to access all the records defined in a table
+- [Single value](./Single-value): remove duplicate rows
 
 ### Columns data types
-- [Integer](./Column-integer) : 8, 16, 32 and 64 bits, signed or unsigned integer data type
-- [String](./Column-string) : string data type
-- [Label](./Column-label) : define labels to access individual rows from your source code
-- [Join](./Column-join) : manage references between tables
+- [Integer](./Column-integer): 8, 16, 32 and 64 bits, signed or unsigned integer data type
+- [String](./Column-string): string data type
+- [Object](./Column-object): references to object defined in source code
+- [Label](./Column-label): define labels to access individual rows from your source code
+- [Join](./Column-join): manage references between tables
