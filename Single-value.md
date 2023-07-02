@@ -18,7 +18,7 @@ In the *col* subsection, add the *single* field with the *true* value.
 [[table]]
 
 [[table.col]]
-array = true
+single = true
 ```
 
 If several rows have the same value for this column, only the first row is kept; rows with empty values are also skipped.
