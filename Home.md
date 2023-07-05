@@ -45,7 +45,9 @@ And it can also work with joins between tables, allowing a field in the first ta
 
 ### Columns data types
 - [Integer](./Column-integer): 8, 16, 32 and 64 bits, signed or unsigned integer data type
+- [Float](./Column-float):   32 and 64 bits, floating point number data type
 - [String](./Column-string): string data type
+- [Boolean](./Column-boolean): boolean data type
 - [Object](./Column-object): references to object defined in source code
 - [Label](./Column-label): define labels to access individual rows from your source code
 - [Join](./Column-join): manage references between tables
