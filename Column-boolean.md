@@ -4,6 +4,8 @@ Boolean data type is used for values that can be true or false.
 ## configuration file
 
 In the table.col section, use the format field with the 'bool' value.
+
+In data source, you can use true/false yes/no and 1/0 values. Case is insensitive.
  
 ## Rust code
 In Rust code the *bool* type  will be used.
