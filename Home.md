@@ -52,6 +52,6 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Join](./Column-join): manage references between tables
 
 ## Howto
-- [Traits](./Traits): use traits to add custom methods to generated structures
+- [Custom methods](./Custom-methods): add custom methods to generated structures in Rust
 - [Optional values](./Optional-values): available strategies to handle optional values
 - [Many-to-many join](./Many-to-many-join): n-n relationship between two tables
