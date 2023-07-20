@@ -38,7 +38,6 @@ And it can also work with joins between tables, allowing a field in the first ta
 ## References
 
 ### Functions
-- [Traits](./Traits): use traits to add custom methods to generated structures
 - [Range searching](./Range-searching): indexed search of rows by values
 - [Array accessor](./Array-accessor): to access all the records defined in a table
 - [Single value](./Single-value): remove duplicate rows
@@ -53,5 +52,6 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Join](./Column-join): manage references between tables
 
 ## Howto
+- [Traits](./Traits): use traits to add custom methods to generated structures
 - [Optional values](./Optional-values): available strategies to handle optional values
 - [Many-to-many join](./Many-to-many-join): n-n relationship between two tables
