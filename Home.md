@@ -51,3 +51,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Object](./Column-object): references to object defined in source code
 - [Label](./Column-label): define labels to access individual rows from your source code
 - [Join](./Column-join): manage references between tables
+
+## Howto
+- [Optional values](./Optional-values): available strategies to handle optional values
+- [Many-to-many join](./Many-to-many-join): n-n relationship between two tables
