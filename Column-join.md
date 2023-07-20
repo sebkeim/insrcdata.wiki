@@ -12,10 +12,10 @@ Create table.join in source table with the following field :
  
 ## Rust code
  
-If allow_null is set to true, the getter method will return an Option
+If optional is set to true, the getter method will return an Option
 
 ## C code
  
-If allow_null is set to true, the getter method will return true if a join is defined and you will have to provide a pointer as argument  to retrieve the reference to the target row.
+If optional is set to true, the getter method will return true if a join is defined and you will have to provide a pointer as argument  to retrieve the reference to the target row.
  
  
