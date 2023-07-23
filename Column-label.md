@@ -14,6 +14,8 @@ An enum containing all the label will be generated.
 This enum implements the Deref Trait to allow direct access to the fields of the corresponding row in the generated array.
 
 Identifiers are automatically converted to  UpperCamelCase.
+
+You can use the `as_label` option to generate a method that will return the enum variant corresponding to the row.
  
 ## C code
 
