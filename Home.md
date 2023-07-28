@@ -50,6 +50,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Object](./Column-object): references to object defined in source code
 - [Label](./Column-label): define labels to access individual rows from your source code
 - [Join](./Column-join): manage references between tables
+- [Variant](./Column-variant): each row can link to a record in a specific table 
 
 ## Howto
 - [Custom methods](./Custom-methods): add custom methods to generated structures in Rust
