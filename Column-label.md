@@ -15,7 +15,8 @@ This enum implements the Deref Trait to allow direct access to the fields of the
 
 Identifiers are automatically converted to  UpperCamelCase.
 
-You can use the `as_label` option to generate a method that will return the enum variant corresponding to the row.
+You can use the `as_label` option to generate a method that will return the enum variant corresponding to the row. 
+This option sate a string argument, which is the name of the generated method.
  
 ## C code
 
