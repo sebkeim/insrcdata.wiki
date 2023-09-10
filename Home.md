@@ -32,8 +32,8 @@ It will also create methods for retrieving a particular record,  either by searc
 And it can also work with joins between tables, allowing a field in the first table to contain a reference to a record in the second table.
 
 ## Tutorials
-
 - [HelloWorld](./Hello-World-tutorial): a minimalist sample that displays the famous “Hello, World!”.
+- [Rust build script](./Rust-build-script): call insrcdata from build.rs in your cargo project.
  
 ## References
 
