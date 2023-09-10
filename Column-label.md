@@ -8,6 +8,8 @@ The enum type implementing the label collection will be take the name of the col
 
 The csv doesn't need to define a label for each row : empty labels will be ignored
 
+The `label_helps` option can be set with the name of the column to use when generating inline help comment
+
 ## Rust code
 
 An enum containing all the label will be generated. 
