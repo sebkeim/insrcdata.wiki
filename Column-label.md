@@ -13,7 +13,7 @@ The `label_helps` option can be set with the name of the column to use when gene
 ## Rust code
 
 An enum containing all the label will be generated. 
-This enum implements the Deref Trait to allow direct access to the fields of the corresponding row in the generated array.
+The struct implements the [From Trait](https://doc.rust-lang.org/std/convert/trait.From.html) for this enum, allowing to retrieve the corresponding row.
 
 Identifiers are automatically converted to  UpperCamelCase.
 
@@ -51,5 +51,4 @@ Don't rely on case to differentiate two identifiers :  identifier case will be a
 
 We suggest the use of SHOUTY_SNAKE_CASE identifiers in source.csv files
 
-You should use the plural form of the table as enum type name. 
  
