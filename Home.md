@@ -36,6 +36,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Rust build script](./Rust-build-script): call insrcdata from build.rs in your cargo project
  
 ## References
+- [Design principles]: considerations about  the functions and architecture of *insrcdata*
 
 ### Functions
 - [Range searching](./Range-searching): indexed search of rows by values
@@ -56,3 +57,6 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Custom methods](./Custom-methods): add custom methods to generated structures in Rust
 - [Optional values](./Optional-values): available strategies to handle optional values
 - [Many-to-many join](./Many-to-many-join): n-n relationship between two tables
+- [Persistent identifiers](./Persistent-identifiers): save a reference to a row in database 
+- [Open dataset](./Open-dataset): allow clients to extend a table
+
