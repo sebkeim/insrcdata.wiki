@@ -36,7 +36,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Rust build script](./Rust-build-script): call insrcdata from build.rs in your cargo project
  
 ## References
-- [Design principles]: considerations about  the functions and architecture of *insrcdata*
+- [Design principles](./Design-principles) : considerations about  the functions and architecture of *insrcdata*
 
 ### Functions
 - [Range searching](./Range-searching): indexed search of rows by values
