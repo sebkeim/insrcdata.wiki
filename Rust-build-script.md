@@ -23,9 +23,11 @@ fn main() -> insrcdata::Result<()> {
 }
 ```
 
+Note that all file paths are relative to build script's current directory package, so the previous sample assume that you have created the
+insrcdata directory a the root of the package.
+
 This kind of build script is used by [hello world](https://github.com/sebkeim/insrcdata/blob/main/examples/helloworld/rust-helloworld/build.rs) sample.
-
-
+ 
 ## Declaration in script
 The second option is to write the configuration into the script, as a multi-line string using the toml syntax:
 
