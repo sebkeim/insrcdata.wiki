@@ -34,9 +34,6 @@ And it can also work with joins between tables, allowing a field in the first ta
 ## Tutorials
 - [HelloWorld](./Hello-World-tutorial): a minimalist sample that displays the famous “Hello, World!”
 - [Rust build script](./Rust-build-script): call insrcdata from build.rs in your cargo project
- 
-## References
-- [Design principles](./Design-principles) : considerations about  the functions and architecture of *insrcdata*
 
 ### Functions
 - [Range searching](./Range-searching): indexed search of rows by values
@@ -59,4 +56,7 @@ And it can also work with joins between tables, allowing a field in the first ta
 - [Many-to-many join](./Many-to-many-join): n-n relationship between two tables
 - [Persistent identifiers](./Persistent-identifiers): save a reference to a row in database 
 - [Open dataset](./Open-dataset): allow clients to extend a table
+
+## References
+- [Design principles](./Design-principles) : considerations about  the functions and architecture of *insrcdata*
 
